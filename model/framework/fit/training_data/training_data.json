@@ -1,0 +1,27 @@
+{
+  "eos_id": "eos4wt0",
+  "slug": "morgan-binary-fps",
+  "task": "Representation",
+  "subtask": "Featurization",
+  "status": "no_training_set",
+  "label_origin": "none",
+  "negatives": "none",
+  "training_subset": "none",
+  "data_match": "none",
+  "libraries": [
+    {
+      "name": "none",
+      "status": "none",
+      "dataset_role": "none",
+      "reason_code": "rules",
+      "reason": "RDKit Morgan bit fingerprint (radius 3, 2048 bits, with chirality); deterministic, nothing fitted.",
+      "evidence": "model/framework/code/main.py: AllChem.GetMorganFingerprintAsBitVect(mol, useChirality=True, radius=3, nBits=2048); model/checkpoints holds only README.md",
+      "confidence": "high"
+    }
+  ],
+  "migration": {
+    "from": "October 2026 collection record (README and provenance.csv)",
+    "collected": "October 2026",
+    "converted": "2026-12-21"
+  }
+}
